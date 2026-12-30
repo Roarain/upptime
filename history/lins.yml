@@ -1,7 +1,7 @@
 url: https://lins.sensoro.com
-status: up
-code: 200
-responseTime: 858
-lastUpdated: 2026-12-30T03:15:22.654Z
+status: down
+code: 503
+responseTime: 746
+lastUpdated: 2026-12-30T22:52:05.854Z
 startTime: 2020-12-28T09:05:27.000Z
 generator: Upptime <https://github.com/upptime/upptime>
